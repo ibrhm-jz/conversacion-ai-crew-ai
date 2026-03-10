@@ -1,0 +1,25 @@
+[project]
+name = "test_karla_ai"
+version = "0.1.0"
+description = "test_karla_ai using crewAI"
+authors = [{ name = "Your Name", email = "you@example.com" }]
+requires-python = ">=3.10,<3.14"
+dependencies = [
+    "crewai[litellm,tools]==1.10.1",
+]
+
+[project.scripts]
+test_karla_ai = "test_karla_ai.main:run"
+run_crew = "test_karla_ai.main:run"
+train = "test_karla_ai.main:train"
+replay = "test_karla_ai.main:replay"
+test = "test_karla_ai.main:test"
+run_with_trigger = "test_karla_ai.main:run_with_trigger"
+chat = "test_karla_ai.chat:run_chat"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.crewai]
+type = "crew"
